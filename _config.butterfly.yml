@@ -15,7 +15,7 @@ nav:
   display_title: true
   display_post_title: true
   # Whether to fix navigation bar
-  fixed: false
+  fixed: true
 
 menu:
   # Home: / || fas fa-home
@@ -26,16 +26,18 @@ menu:
   博文 || fa fa-graduation-cap:
     分类: /categories/ || fa fa-archive
     标签: /tags/ || fa fa-tags
-    归档: /archives/ || fa fa-folder-open
+  归档: /archives/ || fa fa-folder-open
   生活 || fas fa-list:
-    分享: /shuoshuo/ || fa fa-comments-o
+    分享: /shuoshuo/ || fa fa-comment-o
     相册: /photos/ || fa fa-camera-retro
-    音乐: /music/ || fa fa-music
-    影视: /movies/ || fas fa-video
+    # 音乐: /music/ || fa fa-music
+    # 影视: /movies/ || fas fa-video
+    书籍: /books/ || fa fa-book
+    格言: /aphorisms/ || fa fa-feather-alt
   友链: /links/ || fa fa-link
   留言板: /comment/ || fa fa-paper-plane
   #留言板: /messageboard/ || fa fa-paper-plane
-  关于笔者: /about/ || fas fa-heart  
+  关于笔者: /about/ || fa fa-user
 
 # --------------------------------------
 # Code Blocks Settings
@@ -70,14 +72,14 @@ social:
 favicon: /img/favicon.png
 
 avatar:
-  img: /img/butterfly-icon.png
+  img: https://qinqichen.github.io/images/self.jpg
   effect: false
 
 # Disable all banner images
 disable_top_img: false
 
-# If the banner of page not setting, it will show the default_top_img
-default_top_img:
+# If the banner of page not setting, it will show the default_top_img 页面头图设置
+default_top_img: false
 
 # The banner image of index page
 index_img:
@@ -275,7 +277,7 @@ footer:
     since: 2025
   # Copyright of theme and framework
   copyright:
-    enable: true
+    enable: false
     version: true
   custom_text:
 
@@ -302,10 +304,10 @@ aside:
       enable: true
       icon: fab fa-github
       text: Follow Me
-      link: https://github.com/xxxxxx
+      link: https://github.com/Qinqichen
   card_announcement:
     enable: true
-    content: This is my Blog
+    content: 这是我的个人博客，用于记录生活。偶尔分享一些学习经验。
   card_recent_post:
     enable: true
     # If set 0 will show all
@@ -321,14 +323,14 @@ aside:
     storage: 10
     avatar: true
   card_categories:
-    enable: true
+    enable: false
     # If set 0 will show all
     limit: 8
     # Choose: none / true / false
     expand: none
     sort_order:
   card_tags:
-    enable: true
+    enable: false
     # If set 0 will show all
     limit: 40
     color: false
@@ -359,7 +361,7 @@ aside:
   card_webinfo:
     enable: true
     post_count: true
-    last_push_date: true
+    last_push_date: true  
     sort_order:
     # Time difference between publish date and now
     # Formal: Month/Day/Year Time or Year/Month/Day Time
